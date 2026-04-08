@@ -1,0 +1,35 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Env / local config
+.env
+.env.*
+!.env.example
+
+# PHP / composer (if added later)
+/vendor/
+composer.lock
+
+# Runtime/cache
+*.cache
+*.tmp
+*.bak
+
+# User uploads (nao versionar conteudo gerado em producao)
+assets/uploads/*
+!assets/uploads/.gitkeep
+!assets/uploads/avatars/
+assets/uploads/avatars/*
+!assets/uploads/avatars/.gitkeep
+
+# Optional subfolders used by app
+assets/uploads/library/*
+!assets/uploads/library/.gitkeep
+assets/uploads/quiz/*
+!assets/uploads/quiz/.gitkeep
